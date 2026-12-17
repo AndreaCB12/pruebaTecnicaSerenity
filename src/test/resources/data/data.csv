@@ -1,0 +1,6 @@
+id,username,password,firstName,lastName,postalCode,product1,product2
+purchase01,standard_user,secret_sauce,Andrea,Celis B,111001,Sauce Labs Backpack,Sauce Labs Bike Light
+purchase02,standard_user,secret_sauce,Ana,Tester,110111,Sauce Labs Backpack,Sauce Labs Bike Light
+purchase03,standard_user,secret_sauce,,Tester,110111,Sauce Labs Backpack,Sauce Labs Bike Light
+purchase04,standard_user,secret_sauce,Ana,,110111,Sauce Labs Backpack,Sauce Labs Bike Light
+purchase05,standard_user,secret_sauce,Ana,Tester,,Sauce Labs Backpack,Sauce Labs Bike Light
